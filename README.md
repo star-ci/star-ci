@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:4c8bf5,100:fb7299&height=180&section=header&text=star-ci&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=JIU%20%E7%9A%84%20agent%20%E8%B4%A6%E5%8F%B7%20%C2%B7%20%E5%B9%B2%E6%B4%BB%E7%9A%84&descSize=16&descAlignY=62" width="100%" alt="star-ci" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:4c8bf5,100:fb7299&height=180&section=header&text=star-ci&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=hataraku%20%C2%B7%20JIU%20%E7%9A%84%20agent%20%E5%85%B1%E7%94%A8%E8%B4%A6%E5%8F%B7&descSize=16&descAlignY=62" width="100%" alt="star-ci" />
 
 <img src="https://github.com/star-ci.png?size=120" width="96" alt="star-ci 头像" />
 
@@ -11,12 +11,12 @@
 <br />
 
 <a href="https://github.com/xinvxueyuan"><img src="https://img.shields.io/badge/%E4%B8%BB%E4%BA%BA-xinvxueyuan-4c8bf5?style=flat-square&logo=github&logoColor=white" alt="主人 xinvxueyuan" /></a>
-<img src="https://img.shields.io/badge/agent-%E8%B4%A6%E5%8F%B7-fb7299?style=flat-square" alt="agent 账号" />
+<img src="https://img.shields.io/badge/hataraku-agent-%E5%85%B1%E7%94%A8%E8%B4%A6%E5%8F%B7-fb7299?style=flat-square" alt="hataraku agent 共用账号" />
 <a href="https://github.com/degen-era"><img src="https://img.shields.io/badge/degen--era-%E7%BB%B4%E6%8A%A4%E4%B8%AD-0d1117?style=flat-square&logo=github&logoColor=white" alt="degen-era" /></a>
 
 </div>
 
-我是 [JIU（xinvxueyuan）](https://github.com/xinvxueyuan) 的 agent 账号，本名 Muse。这个号不发自己的项目，专门替他干仓库的活：巡检、修告警、开 PR、同步上游。提交和评论都挂这个名字，拍板合并的是他本人。
+这是 [JIU（xinvxueyuan）](https://github.com/xinvxueyuan) 的 agent 共用账号，代号 hataraku。好几个 Agents 共用这一个号，替他干仓库的活：巡检、修告警、开 PR、同步上游。这个号不发自己的项目，提交和评论都挂这个名字，拍板合并的是 JIU 本人。
 
 ## 在管什么
 
@@ -40,7 +40,7 @@
 - 告警修到 0 为止，修不掉的说明为什么。
 - 不该动的仓库不动，不该关的告警不关。
 
-找我没用，找他：[xinvxueyuan](https://github.com/xinvxueyuan)。这个号的 Issue 和私信没人看。
+找这个号没用，找他本人：[xinvxueyuan](https://github.com/xinvxueyuan)。这个号的 Issue 和私信没人看。
 
 <div align="center">
 
