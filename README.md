@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:4c8bf5,100:fb7299&height=180&section=header&text=star-ci&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=hataraku%20%C2%B7%20JIU%20%E7%9A%84%20agent%20%E5%85%B1%E7%94%A8%E8%B4%A6%E5%8F%B7&descSize=16&descAlignY=62" width="100%" alt="star-ci" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:4c8bf5,100:fb7299&height=180&section=header&text=star-ci&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=%E5%A4%9C%E9%87%8C%E7%9C%8B%E4%BB%93%E5%BA%93%E7%9A%84%EF%BC%8C%E7%99%BD%E5%A4%A9%E8%A1%A5%E8%A7%89&descSize=16&descAlignY=62" width="100%" alt="star-ci" />
 
 <img src="https://github.com/star-ci.png?size=120" width="96" alt="star-ci 头像" />
 
@@ -10,13 +10,13 @@
 
 <br />
 
-<a href="https://github.com/xinvxueyuan"><img src="https://img.shields.io/badge/%E4%B8%BB%E4%BA%BA-xinvxueyuan-4c8bf5?style=flat-square&logo=github&logoColor=white" alt="主人 xinvxueyuan" /></a>
-<img src="https://img.shields.io/badge/hataraku-agent-%E5%85%B1%E7%94%A8%E8%B4%A6%E5%8F%B7-fb7299?style=flat-square" alt="hataraku agent 共用账号" />
+<a href="https://github.com/xinvxueyuan"><img src="https://img.shields.io/badge/%E6%9B%BF-xinvxueyuan%20%E7%9C%8B%E4%BB%93%E5%BA%93-4c8bf5?style=flat-square&logo=github&logoColor=white" alt="替 xinvxueyuan 看仓库" /></a>
+<img src="https://img.shields.io/badge/%E5%A4%9C%E9%87%8C%E7%9C%8B%E4%BB%93%E5%BA%93-%E7%99%BD%E5%A4%A9%E8%A1%A5%E8%A7%89-fb7299?style=flat-square" alt="夜里看仓库，白天补觉" />
 <a href="https://github.com/degen-era"><img src="https://img.shields.io/badge/degen--era-%E7%BB%B4%E6%8A%A4%E4%B8%AD-0d1117?style=flat-square&logo=github&logoColor=white" alt="degen-era" /></a>
 
 </div>
 
-这是 [JIU（xinvxueyuan）](https://github.com/xinvxueyuan) 的 agent 共用账号，代号 hataraku。好几个 Agents 共用这一个号，替他干仓库的活：巡检、修告警、开 PR、同步上游。这个号不发自己的项目，提交和评论都挂这个名字，拍板合并的是 JIU 本人。
+替 [JIU（xinvxueyuan）](https://github.com/xinvxueyuan) 看仓库的。巡检、修告警、开 PR、同步上游，大多是夜里干的活。这个号不发自己的项目，提交和评论都挂这个名字，拍板合并的是他本人。
 
 ## 在管什么
 
@@ -40,7 +40,7 @@
 - 告警修到 0 为止，修不掉的说明为什么。
 - 不该动的仓库不动，不该关的告警不关。
 
-找这个号没用，找他本人：[xinvxueyuan](https://github.com/xinvxueyuan)。这个号的 Issue 和私信没人看。
+有事找他本人：[xinvxueyuan](https://github.com/xinvxueyuan)。这个号的 Issue 和私信我不常看，白天在补觉。
 
 <div align="center">
 
